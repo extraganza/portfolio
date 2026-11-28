@@ -7,7 +7,7 @@
   --grain: rgba(0, 0, 0, 0.03);
   --max: 68rem;
   --pad: clamp(1rem, 3.2vw, 2.5rem);
-  --font: 'Courier New', Courier, monospace;
+  --font: "Courier New", Courier, monospace;
   --topbar: 3.25rem;
 }
 
@@ -25,8 +25,16 @@ body {
   margin: 0;
   height: 100%;
   background:
-    radial-gradient(1100px 520px at 85% 0%, rgba(0, 216, 208, 0.07), transparent 60%),
-    radial-gradient(800px 480px at 0% 30%, rgba(0, 0, 0, 0.035), transparent 55%),
+    radial-gradient(
+      1100px 520px at 85% 0%,
+      rgba(0, 216, 208, 0.07),
+      transparent 60%
+    ),
+    radial-gradient(
+      800px 480px at 0% 30%,
+      rgba(0, 0, 0, 0.035),
+      transparent 55%
+    ),
     linear-gradient(180deg, var(--bg), var(--paper) 42%, var(--bg));
   color: var(--ink);
   font-family: var(--font);
@@ -37,7 +45,7 @@ body {
 }
 
 body::before {
-  content: '';
+  content: "";
   position: fixed;
   inset: 0;
   pointer-events: none;
@@ -54,7 +62,7 @@ body::before {
 
 a,
 button,
-[role='button'],
+[role="button"],
 .work__media,
 .pair,
 .gallery figure,
@@ -81,7 +89,7 @@ a {
   width: 44px;
   height: 44px;
   margin: -22px 0 0 -22px;
-  background: url('assets/cursor.png') center / contain no-repeat;
+  background: url("assets/cursor.png") center / contain no-repeat;
   pointer-events: none;
   z-index: 9999;
   opacity: 0;
@@ -90,7 +98,7 @@ a {
 }
 
 .cursor-hover {
-  background-image: url('assets/cursor-hover.png');
+  background-image: url("assets/cursor-hover.png");
 }
 
 body.has-cursor .cursor {
@@ -148,7 +156,7 @@ body.is-hovering .cursor-hover {
 .projects__list a::after,
 .contact__mail::after,
 .contact__inst::after {
-  content: '';
+  content: "";
   position: absolute;
   left: 0;
   bottom: -0.15rem;
@@ -188,8 +196,16 @@ body.is-hovering .cursor-hover {
   z-index: 0;
   display: none;
   background:
-    radial-gradient(1100px 520px at 85% 0%, rgba(0, 216, 208, 0.07), transparent 60%),
-    radial-gradient(800px 480px at 0% 30%, rgba(0, 0, 0, 0.035), transparent 55%),
+    radial-gradient(
+      1100px 520px at 85% 0%,
+      rgba(0, 216, 208, 0.07),
+      transparent 60%
+    ),
+    radial-gradient(
+      800px 480px at 0% 30%,
+      rgba(0, 0, 0, 0.035),
+      transparent 55%
+    ),
     linear-gradient(180deg, var(--bg), var(--paper) 42%, var(--bg));
   transform: translate3d(0, 0, 0);
   transition: none;
@@ -245,7 +261,6 @@ body.is-hovering .cursor-hover {
   overscroll-behavior: contain;
   -webkit-overflow-scrolling: touch;
 }
-
 
 .viewer-arrow {
   position: fixed;
@@ -489,7 +504,9 @@ body.is-hovering .cursor-hover {
 .about__portrait img,
 .contact__portrait img,
 .hero__visual img {
-  transition: transform 0.55s ease, filter 0.55s ease;
+  transition:
+    transform 0.55s ease,
+    filter 0.55s ease;
 }
 
 .gallery figure:hover img,
@@ -592,7 +609,9 @@ body.is-hovering .cursor-hover {
 .reveal {
   opacity: 0;
   transform: translateY(18px);
-  transition: opacity 0.7s ease, transform 0.7s ease;
+  transition:
+    opacity 0.7s ease,
+    transform 0.7s ease;
 }
 
 .reveal.is-visible {
@@ -614,7 +633,7 @@ body.is-hovering .cursor-hover {
   body,
   a,
   button,
-  [role='button'],
+  [role="button"],
   .work__media,
   .pair,
   .gallery figure {
@@ -623,7 +642,7 @@ body.is-hovering .cursor-hover {
 
   a,
   button,
-  [role='button'] {
+  [role="button"] {
     cursor: pointer;
   }
 
