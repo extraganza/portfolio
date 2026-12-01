@@ -121,18 +121,12 @@ body.is-hovering .cursor-hover {
   z-index: 50;
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: flex-end;
   gap: 1rem;
   height: var(--topbar);
   padding: 0 var(--pad);
   background: #ffffff;
   border-bottom: 1px solid rgba(0, 0, 0, 0.06);
-}
-
-.brand {
-  font-size: clamp(1.25rem, 2.8vw, 1.85rem);
-  letter-spacing: 0.04em;
-  font-weight: 700;
 }
 
 .nav {
@@ -331,15 +325,6 @@ body.is-hovering .cursor-hover {
   box-sizing: border-box;
 }
 
-.hero__brand {
-  margin: 0;
-  flex: 0 0 auto;
-  font-size: clamp(2rem, 5.2vw, 3.5rem);
-  line-height: 1.05;
-  letter-spacing: 0.02em;
-  font-weight: 700;
-}
-
 .hero__menu {
   display: flex;
   flex-direction: column;
@@ -423,12 +408,6 @@ body.is-hovering .cursor-hover {
   gap: clamp(0.9rem, 2.2vh, 1.35rem);
   font-size: clamp(1rem, 2.2vw, 1.45rem);
   letter-spacing: 0.02em;
-}
-
-.year-tag {
-  margin: 0 0 0.75rem;
-  color: var(--accent);
-  font-size: clamp(1.5rem, 4vw, 2.6rem);
 }
 
 .project__title {
@@ -721,13 +700,6 @@ body.is-hovering .cursor-hover {
 
   .hero__menu {
     margin: 2rem 0;
-  }
-
-  .hero__brand {
-    font-size: clamp(1.85rem, 10vw, 2.6rem);
-  }
-
-  .hero__menu {
     font-size: clamp(1.05rem, 5.5vw, 1.35rem);
   }
 
