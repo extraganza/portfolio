@@ -668,7 +668,7 @@ body.is-hovering .cursor-hover {
     left: auto;
     height: auto;
     overflow: visible;
-    padding: calc(var(--topbar) + 1.5rem) 0 2rem;
+    padding: calc(var(--topbar) + 1.5rem) var(--pad) 2rem;
   }
 
   .viewer-arrow {
@@ -683,7 +683,7 @@ body.is-hovering .cursor-hover {
     grid-template-columns: 1fr;
     height: auto;
     overflow: visible;
-    padding-top: calc(var(--topbar) + 1.5rem);
+    padding: calc(var(--topbar) + 1.5rem) var(--pad) 1.5rem;
   }
 
   .hero__visual {
